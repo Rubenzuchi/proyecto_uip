@@ -95,6 +95,7 @@ export default function App() {
           )}
           {currentView === 'report' && (
             <ReportView
+              items={items}
               onSubmit={handleCreateItem}
               onCancel={() => setView('user')}
               apiError={apiError}
